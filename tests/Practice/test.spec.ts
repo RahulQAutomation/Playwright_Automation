@@ -22,7 +22,7 @@ test('download file', async ({page})=>{
 
 });
 
-test.only('Verify all links under Connect with Us section', async ({ page }) => {
+test('Verify all links under Connect with Us section', async ({ page }) => {
 
     await page.goto('https://www.amazon.in/');
 
@@ -66,4 +66,10 @@ test.only('Verify all links under Connect with Us section', async ({ page }) => 
 
         console.log(`Link ${i + 1}: ${linkText} - ${href}`);
     }
+});
+
+test('loctor test', async({page})=>{
+
+   await page.goto('https://www.amazon.in/');
+
 });
